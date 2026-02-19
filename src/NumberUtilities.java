@@ -8,6 +8,11 @@
  * @author 91743
  */
 public class NumberUtilities {
+    public void alertLowStock(String itemName, int stockLevel) {
+    if (stockLevel < 5) {
+        System.out.println("LOW STOCK ALERT: " + itemName + " remaining: " + stockLevel);
+    }
+}
 
     public boolean isPrime(int number) {
         if (number <= 1) {
@@ -45,4 +50,5 @@ public class NumberUtilities {
             System.out.println("LOW STOCK ALERT: " + itemName + " remaining: " + stockLevel);
         }
     }
+    
 }
