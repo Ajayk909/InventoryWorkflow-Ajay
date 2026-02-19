@@ -8,7 +8,7 @@
  * @author 91743
  */
 public class NumberUtilities {
-    
+
     public boolean isPrime(int number) {
         if (number <= 1) {
             return false;
@@ -20,7 +20,7 @@ public class NumberUtilities {
         }
         return true;
     }
-    
+
     public int findMaximum(int a, int b, int c) {
         int max = a;
         if (b > max) {
@@ -30,5 +30,19 @@ public class NumberUtilities {
             max = c;
         }
         return max;
+    }
+
+    // ✅ New method #1 (for Commit 1)
+    public int checkStockLevel(String itemName) {
+        // Placeholder logic for lab
+        // In a real app, this would check DB or inventory service
+        return 10;
+    }
+
+    // ✅ New method #2 (for Commit 2)
+    public void alertLowStock(String itemName, int stockLevel) {
+        if (stockLevel < 5) {
+            System.out.println("LOW STOCK ALERT: " + itemName + " remaining: " + stockLevel);
+        }
     }
 }
